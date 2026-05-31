@@ -29,7 +29,7 @@
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Man%20Technologist%20Light%20Skin%20Tone.png" width="35"/> About Me
 
-<img align="right" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TANVIR-AHMED-7618&layout=donut-vertical&theme=tokyonight&hide_border=true&bg_color=0f0f1a&title_color=6c63ff&text_color=8892b0&langs_count=8&hide=hack" width="260"/>
+<img align="right" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=TANVIR-AHMED-7618&layout=donut-vertical&theme=tokyonight&hide_border=true&bg_color=0f0f1a&title_color=6c63ff&text_color=8892b0&langs_count=8&hide=hack" width="260"/>
 
 ```js
 const tanvir = {
@@ -49,7 +49,7 @@ const tanvir = {
 > *Motivated Software Engineer with strong full stack development, data analysis, and problem‑solving skills. Dedicated to building efficient, scalable applications and extracting insights from complex data.*
 
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Telescope.png" width="18"/> Currently **Data Analyst** @ Strategy and Policy Forum, Dhaka  
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Seedling.png" width="18"/> Passionate about **Cloud Architecture**, **AI/ML** & **Cybersecurity**  
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Seedling.png" width="18"/> Passionate about **Cloud Architecture**, **AI/ML** & **Cybersecurity**  
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Chess%20Pawn.png" width="18"/> Fun fact: **Junior Chess Champion** — 7th in Dhaka Division!  
 <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Symbols/Check%20Mark%20Button.png" width="18"/> **Available for Opportunities**
 
@@ -251,7 +251,7 @@ const tanvir = {
 
 <details>
 <summary>
-<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Robot.png" width="25"/> Data Science, AI & ML — <code>Average: 75%</code></h3>
+<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" width="25"/> Data Science, AI & ML — <code>Average: 75%</code></h3>
 </summary>
 <br/>
 
@@ -287,7 +287,7 @@ const tanvir = {
 
 <details>
 <summary>
-<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Brain.png" width="25"/> Algorithm & Data Structures — <code>Average: 75%</code></h3>
+<h3><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Brain.png" width="25"/> Algorithm & Data Structures — <code>Average: 75%</code></h3>
 </summary>
 <br/>
 
@@ -324,7 +324,7 @@ const tanvir = {
 <!--    COMPETITIVE PROGRAMMING         -->
 <!-- ═══════════════════════════════════ -->
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Trophy.png" width="35"/> Competitive Programming
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Trophy.png" width="35"/> Competitive Programming
 
 <div align="center">
 
@@ -345,7 +345,7 @@ const tanvir = {
 <a href="https://codeforces.com/profile/Tanvir_PSTU15">
 <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" width="100%"/>
 <br/><br/>
-<img src="https://cdn.iconscout.com/icon/free/png-256/free-codeforces-logo-icon-download-in-svg-png-gif-file-formats--programming-langugae-freebies-pack-logos-icons-3628695.png" width="80" height="80"/>
+<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" width="80" height="80"/>
 <br/><br/>
 <img src="https://img.shields.io/badge/Solved-534-1F8ACB?style=flat-square&labelColor=0f0f1a"/>
 <br/>
@@ -364,7 +364,7 @@ const tanvir = {
 <a href="https://leetcode.com/u/TAN_VIR/">
 <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" width="100%"/>
 <br/><br/>
-<img src="https://cdn.iconscout.com/icon/free/png-256/free-leetcode-logo-icon-download-in-svg-png-gif-file-formats--technology-social-media-vol-4-pack-logos-icons-2944960.png" width="80" height="80"/>
+<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" width="80" height="80"/>
 <br/><br/>
 <img src="https://img.shields.io/badge/Solved-119-FFA116?style=flat-square&labelColor=0f0f1a"/>
 <br/>
@@ -383,7 +383,7 @@ const tanvir = {
 <a href="https://www.hackerrank.com/profile/TAN_VIR_020">
 <img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" width="100%"/>
 <br/><br/>
-<img src="https://cdn.iconscout.com/icon/free/png-256/free-hackerrank-logo-icon-download-in-svg-png-gif-file-formats--technology-social-media-vol-4-pack-logos-icons-2944961.png" width="80" height="80"/>
+<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" width="80" height="80"/>
 <br/><br/>
 <img src="https://img.shields.io/badge/Solved-80-00EA64?style=flat-square&labelColor=0f0f1a"/>
 <br/>
@@ -402,7 +402,7 @@ const tanvir = {
 <a href="https://judge.beecrowd.com/en/profile/Tanvir-7">
 <img src="https://img.shields.io/badge/Beecrowd-333333?style=for-the-badge&logo=beecrowd&logoColor=white" width="100%"/>
 <br/><br/>
-<img src="https://judge.beecrowd.com/img/5.0/logo-beecrowd.png" width="80" height="80"/>
+<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" width="80" height="80"/>
 <br/><br/>
 <img src="https://img.shields.io/badge/Solved-96-555555?style=flat-square&labelColor=0f0f1a"/>
 <br/>
@@ -421,7 +421,7 @@ const tanvir = {
 
 <br/>
 
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Medal.png" width="22"/> Programming Contests
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Sports%20Medal.png" width="22"/> Programming Contests
 
 <img src="https://img.shields.io/badge/🏆-6c63ff?style=flat-square"/> **ACM ICPC Dhaka Regional Onsite 2019** — Position: **94th** · Team: PSTU IGNITES
 
@@ -443,7 +443,7 @@ const tanvir = {
 <!--         PROJECTS SECTION           -->
 <!-- ═══════════════════════════════════ -->
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Rocket.png" width="35"/> Recent Projects
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="35"/> Recent Projects
 
 <table>
 <tr>
@@ -662,7 +662,7 @@ const tanvir = {
 <a href="https://twitter.com/TanvirAhmed020">
 <img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white" width="100%"/>
 <br/>
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Satellite.png" width="50"/>
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Satellite.png" width="50"/>
 <br/>
 <sub><b>Follow on X</b></sub>
 </a>
@@ -706,7 +706,7 @@ const tanvir = {
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=TANVIR-AHMED-7618&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0f1a&title_color=6c63ff&icon_color=f50057&text_color=8892b0&ring_color=6c63ff&count_private=true&include_all_commits=true"/>
+<img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=TANVIR-AHMED-7618&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0f1a&title_color=6c63ff&icon_color=f50057&text_color=8892b0&ring_color=6c63ff&count_private=true&include_all_commits=true"/>
 <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=TANVIR-AHMED-7618&theme=tokyonight&hide_border=true&background=0f0f1a&stroke=6c63ff33&ring=6c63ff&fire=f50057&currStreakLabel=6c63ff&sideLabels=8892b0&currStreakNum=e0e0e0&sideNums=e0e0e0&dates=8892b0"/>
 
 <br/>
@@ -715,7 +715,7 @@ const tanvir = {
 
 <br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=TANVIR-AHMED-7618&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" width="98%"/>
+<img src="https://github-trophies.vercel.app/?username=TANVIR-AHMED-7618&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" width="98%"/>
 
 </div>
 
@@ -733,11 +733,10 @@ const tanvir = {
 
 <br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TANVIR-AHMED-7618/TANVIR-AHMED-7618/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TANVIR-AHMED-7618/TANVIR-AHMED-7618/output/github-snake.svg"/>
-  <img alt="github-snake" src="https://raw.githubusercontent.com/TANVIR-AHMED-7618/TANVIR-AHMED-7618/output/github-snake-dark.svg"/>
-</picture>
+<!-- Snake animation will appear after setting up GitHub Actions (see instructions below) -->
+<!-- To enable: Create .github/workflows/snake.yml in your profile repo -->
+<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Snake animation"/>
+
 
 <br/><br/>
 
