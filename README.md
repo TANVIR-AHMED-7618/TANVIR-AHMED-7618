@@ -151,7 +151,7 @@ const tanvir = {
 
 <img src="https://img.shields.io/badge/🎨_FRONTEND-70%25-6c63ff?style=for-the-badge&labelColor=0f0f1a"/>
 
-<p align="right">
+<p>
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
@@ -160,7 +160,7 @@ const tanvir = {
 
 <img src="https://img.shields.io/badge/⚙️_BACKEND-82%25-f50057?style=for-the-badge&labelColor=0f0f1a"/>
 
-<p align="right">
+<p>
 <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
 <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white"/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
@@ -170,7 +170,7 @@ const tanvir = {
 
 <img src="https://img.shields.io/badge/🗃️_DATABASE-85%25-ff9a56?style=for-the-badge&labelColor=0f0f1a"/>
 
-<p align="right">
+<p>
 <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
@@ -178,7 +178,7 @@ const tanvir = {
 
 <img src="https://img.shields.io/badge/☁️_DEVOPS-75%25-2496ED?style=for-the-badge&labelColor=0f0f1a"/>
 
-<p align="right">
+<p>
 <img src="https://img.shields.io/badge/CI%2FCD-4CAF50?style=for-the-badge&logo=githubactions&logoColor=white"/>
 <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white"/>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
@@ -189,7 +189,7 @@ const tanvir = {
 
 <img src="https://img.shields.io/badge/🧪_QUALITY_ASSURANCE-80%25-43B02A?style=for-the-badge&labelColor=0f0f1a"/>
 
-<p align="right">
+<p>
 <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white"/>
 <img src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white"/>
 <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
@@ -209,31 +209,31 @@ const tanvir = {
 
 <img src="https://img.shields.io/badge/🔍_INFO_GATHERING-85%25-557C94?style=for-the-badge&labelColor=0f0f1a"/>
 
-<p align="right">
+<p>
 <code>Footprinting</code> <code>Reconnaissance</code> <code>WHOIS Lookup</code> <code>DNS Enumeration</code> <code>Network Mapping</code> <code>Google Dorking</code>
 </p>
 
 <img src="https://img.shields.io/badge/🛡️_VULNERABILITY_SCANNING-80%25-FF6633?style=for-the-badge&labelColor=0f0f1a"/>
 
-<p align="right">
+<p>
 <code>Port Scanning</code> <code>Web App Scanning</code> <code>Network Scanning</code> <code>CVE Identification</code> <code>Risk Assessment</code>
 </p>
 
 <img src="https://img.shields.io/badge/🌐_WEB_PENTESTING-75%25-CC0000?style=for-the-badge&labelColor=0f0f1a"/>
 
-<p align="right">
+<p>
 <code>XSS</code> <code>SQL Injection</code> <code>MITM</code> <code>Brute-force</code> <code>Payload & Shell Attack</code> <code>Session Vulnerability</code>
 </p>
 
 <img src="https://img.shields.io/badge/🔬_DIGITAL_FORENSICS-85%25-4B0082?style=for-the-badge&labelColor=0f0f1a"/>
 
-<p align="right">
+<p>
 <code>Log Analysis</code> <code>Metadata Extraction</code> <code>Memory Forensics</code> <code>File System Analysis</code> <code>Data Recovery</code>
 </p>
 
 <img src="https://img.shields.io/badge/🧰_TOOLS-85%25-1a1a2e?style=for-the-badge&labelColor=0f0f1a"/>
 
-<p align="right">
+<p>
 <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/>
 <img src="https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge&logo=nmap&logoColor=white"/>
 <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
@@ -257,19 +257,19 @@ const tanvir = {
 
 <img src="https://img.shields.io/badge/📊_DATA_ANALYSIS-80%25-150458?style=for-the-badge&labelColor=0f0f1a"/>
 
-<p align="right"><code>Data Collection</code> <code>Cleaning</code> <code>Processing</code> <code>Analysis</code> <code>Visualization</code></p>
+<p><code>Data Collection</code> <code>Cleaning</code> <code>Processing</code> <code>Analysis</code> <code>Visualization</code></p>
 
 <img src="https://img.shields.io/badge/🧠_ARTIFICIAL_INTELLIGENCE-70%25-FF6F00?style=for-the-badge&labelColor=0f0f1a"/>
 
-<p align="right"><code>Supervised Learning</code> <code>NLP</code> <code>Computer Vision</code> <code>Generative AI</code></p>
+<p><code>Supervised Learning</code> <code>NLP</code> <code>Computer Vision</code> <code>Generative AI</code></p>
 
 <img src="https://img.shields.io/badge/⚡_MACHINE_LEARNING-65%25-EE4C2C?style=for-the-badge&labelColor=0f0f1a"/>
 
-<p align="right"><code>Model Building</code> <code>Training</code> <code>Evaluation</code> <code>Neural Networks</code></p>
+<p><code>Model Building</code> <code>Training</code> <code>Evaluation</code> <code>Neural Networks</code></p>
 
 <img src="https://img.shields.io/badge/🧰_TOOLS-85%25-1a1a2e?style=for-the-badge&labelColor=0f0f1a"/>
 
-<p align="right">
+<p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
@@ -293,7 +293,7 @@ const tanvir = {
 
 <img src="https://img.shields.io/badge/💻_BASIC_PROGRAMMING-85%25-00599C?style=for-the-badge&labelColor=0f0f1a"/>
 
-<p align="right">
+<p>
 <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
 <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
@@ -302,7 +302,7 @@ const tanvir = {
 
 <img src="https://img.shields.io/badge/🔷_OOP-70%25-ED8B00?style=for-the-badge&labelColor=0f0f1a"/>
 
-<p align="right">
+<p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
 <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
@@ -310,11 +310,11 @@ const tanvir = {
 
 <img src="https://img.shields.io/badge/🌳_DATA_STRUCTURES-75%25-38ef7d?style=for-the-badge&labelColor=0f0f1a"/>
 
-<p align="right"><code>Array</code> <code>String</code> <code>Stack</code> <code>Queue</code> <code>Tree</code> <code>Graph</code> <code>BST</code> <code>List</code> <code>Dictionary</code></p>
+<p><code>Array</code> <code>String</code> <code>Stack</code> <code>Queue</code> <code>Tree</code> <code>Graph</code> <code>BST</code> <code>List</code> <code>Dictionary</code></p>
 
 <img src="https://img.shields.io/badge/📐_ALGORITHMS-70%25-11998e?style=for-the-badge&labelColor=0f0f1a"/>
 
-<p align="right"><code>Sorting</code> <code>Searching</code> <code>Recursion</code> <code>Greedy</code> <code>Graph Algorithms</code> <code>Dynamic Programming</code></p>
+<p><code>Sorting</code> <code>Searching</code> <code>Recursion</code> <code>Greedy</code> <code>Graph Algorithms</code> <code>Dynamic Programming</code></p>
 
 </details>
 
@@ -337,7 +337,8 @@ const tanvir = {
 
 <!-- ── CP CARDS - SQUARE GRID ── -->
 
-<table>
+<div align="center">
+<table cellspacing="10">
 <tr>
 
 <!-- Codeforces Card -->
@@ -418,6 +419,7 @@ const tanvir = {
 
 </tr>
 </table>
+</div>
 
 <br/>
 
@@ -577,6 +579,50 @@ const tanvir = {
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Scroll.png" width="35"/> Certifications & Training
 
+<!-- Certificate Photo Cards - 4x2 Grid -->
+<div align="center">
+<table>
+<tr>
+<td align="center" width="25%">
+<img src="https://images.unsplash.com/photo-1523050854058-8df90110c476?w=300&h=200&fit=crop" width="100%"/>
+<br/><sub><b>PHP (Laravel) Internship</b><br/>Business Automation Ltd.</sub>
+</td>
+<td align="center" width="25%">
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=300&h=200&fit=crop" width="100%"/>
+<br/><sub><b>Digital Skills Training</b><br/>ICT Division, BCC</sub>
+</td>
+<td align="center" width="25%">
+<img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=300&h=200&fit=crop" width="100%"/>
+<br/><sub><b>Digital Security Course</b><br/>a2i, DSA Bangladesh</sub>
+</td>
+<td align="center" width="25%">
+<img src="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=300&h=200&fit=crop" width="100%"/>
+<br/><sub><b>Mobile App Development</b><br/>ICT Division, PSTU</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="25%">
+<img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=300&h=200&fit=crop" width="100%"/>
+<br/><sub><b>Cybersecurity Fundamentals</b><br/>Online Course</sub>
+</td>
+<td align="center" width="25%">
+<img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=300&h=200&fit=crop" width="100%"/>
+<br/><sub><b>Data Analysis & Visualization</b><br/>Professional Training</sub>
+</td>
+<td align="center" width="25%">
+<img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=300&h=200&fit=crop" width="100%"/>
+<br/><sub><b>Web Development</b><br/>Full Stack Training</sub>
+</td>
+<td align="center" width="25%">
+<img src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=300&h=200&fit=crop" width="100%"/>
+<br/><sub><b>Python & AI/ML</b><br/>Skill Development</sub>
+</td>
+</tr>
+</table>
+</div>
+
+<br/>
+
 <img src="https://img.shields.io/badge/✅-FF2D20?style=flat-square"/> <img src="https://img.shields.io/badge/PHP_(Laravel)_Internship_Program-FF2D20?style=for-the-badge&logo=laravel&logoColor=white"/>
 
 > 🏢 **Business Automation Ltd.** · 📅 Jul — Sep 2024 · ⏱️ 3 Months
@@ -637,14 +683,14 @@ const tanvir = {
 
 <br/><br/>
 
-<!-- Social Card Buttons -->
+<!-- Social Card Buttons with Official Platform Icons -->
 <table>
 <tr>
 <td align="center" width="20%">
 <a href="https://wa.me/8801307641961">
 <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" width="100%"/>
 <br/>
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Mobile%20Phone.png" width="50"/>
+<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/whatsapp.svg" width="50" height="50"/>
 <br/>
 <sub><b>Chat on WhatsApp</b></sub>
 </a>
@@ -653,7 +699,7 @@ const tanvir = {
 <a href="https://www.linkedin.com/in/takhan007/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" width="100%"/>
 <br/>
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Link.png" width="50"/>
+<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" width="50" height="50"/>
 <br/>
 <sub><b>Connect on LinkedIn</b></sub>
 </a>
@@ -662,7 +708,7 @@ const tanvir = {
 <a href="https://twitter.com/TanvirAhmed020">
 <img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white" width="100%"/>
 <br/>
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Satellite.png" width="50"/>
+<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" width="50" height="50"/>
 <br/>
 <sub><b>Follow on X</b></sub>
 </a>
@@ -671,7 +717,7 @@ const tanvir = {
 <a href="https://facebook.com/">
 <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" width="100%"/>
 <br/>
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Blue%20Heart.png" width="50"/>
+<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" width="50" height="50"/>
 <br/>
 <sub><b>Friend on Facebook</b></sub>
 </a>
@@ -680,7 +726,7 @@ const tanvir = {
 <a href="https://github.com/TANVIR-AHMED-7618">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" width="100%"/>
 <br/>
-<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" width="50"/>
+<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" width="50" height="50"/>
 <br/>
 <sub><b>Follow on GitHub</b></sub>
 </a>
@@ -704,17 +750,82 @@ const tanvir = {
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="35"/> GitHub Analytics
 
+<!-- Row 1: Achievements (50%) + GitHub Stats (50%) -->
 <div align="center">
+<table>
+<tr>
 
-<img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=TANVIR-AHMED-7618&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0f1a&title_color=6c63ff&icon_color=f50057&text_color=8892b0&ring_color=6c63ff&count_private=true&include_all_commits=true"/>
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=TANVIR-AHMED-7618&theme=tokyonight&hide_border=true&background=0f0f1a&stroke=6c63ff33&ring=6c63ff&fire=f50057&currStreakLabel=6c63ff&sideLabels=8892b0&currStreakNum=e0e0e0&sideNums=e0e0e0&dates=8892b0"/>
+<!-- LEFT 50%: GitHub Achievements Card -->
+<td width="50%" align="center" valign="top">
+
+### 🏅 GitHub Achievements
+
+<a href="https://github.com/TANVIR-AHMED-7618?achievement=pull-shark&tab=achievements">
+<img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="100"/>
+</a>&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/TANVIR-AHMED-7618?achievement=yolo&tab=achievements">
+<img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="100"/>
+</a>
 
 <br/>
 
+<a href="https://github.com/TANVIR-AHMED-7618?achievement=pull-shark&tab=achievements">
+<img src="https://img.shields.io/badge/Pull_Shark-6c63ff?style=for-the-badge&labelColor=0f0f1a"/>
+</a>&nbsp;
+<a href="https://github.com/TANVIR-AHMED-7618?achievement=yolo&tab=achievements">
+<img src="https://img.shields.io/badge/YOLO-f50057?style=for-the-badge&labelColor=0f0f1a"/>
+</a>
+
+<br/>
+
+<sub>🦈 Merged PRs &nbsp;·&nbsp; 🤠 No review merge</sub>
+
+</td>
+
+<!-- RIGHT 50%: GitHub Stats Card -->
+<td width="50%" valign="top">
+
+<img width="100%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=TANVIR-AHMED-7618&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0f1a&title_color=6c63ff&icon_color=f50057&text_color=8892b0&ring_color=6c63ff&count_private=true&include_all_commits=true"/>
+
+</td>
+
+</tr>
+</table>
+</div>
+
+<!-- Row 2: Streak Stats (full width) -->
+<div align="center">
+
+<img width="98%" src="https://github-readme-streak-stats.herokuapp.com/?user=TANVIR-AHMED-7618&theme=tokyonight&hide_border=true&background=0f0f1a&stroke=6c63ff33&ring=6c63ff&fire=f50057&currStreakLabel=6c63ff&sideLabels=8892b0&currStreakNum=e0e0e0&sideNums=e0e0e0&dates=8892b0"/>
+
+<br/>
+
+<!-- Row 3: Quick Stats Cards (6 items) -->
+<table>
+<tr>
+<td align="center">
+<img src="https://img.shields.io/badge/Total_Commits-265+-6c63ff?style=for-the-badge&labelColor=0f0f1a&logo=git&logoColor=white"/>
+</td>
+<td align="center">
+<img src="https://img.shields.io/badge/Total_Repos-20+-f50057?style=for-the-badge&labelColor=0f0f1a&logo=github&logoColor=white"/>
+</td>
+<td align="center">
+<img src="https://img.shields.io/badge/Total_PRs-2-ff9a56?style=for-the-badge&labelColor=0f0f1a&logo=githubactions&logoColor=white"/>
+</td>
+<td align="center">
+<img src="https://img.shields.io/badge/Contributions-196+-11998e?style=for-the-badge&labelColor=0f0f1a&logo=github&logoColor=white"/>
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- Row 4: Activity Graph -->
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=TANVIR-AHMED-7618&bg_color=0f0f1a&color=6c63ff&line=f50057&point=ff9a56&area_color=6c63ff&area=true&hide_border=true&custom_title=%F0%9F%93%88%20Contribution%20Activity" width="98%"/>
 
 <br/>
 
+<!-- Row 5: Trophies -->
 <img src="https://github-trophies.vercel.app/?username=TANVIR-AHMED-7618&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" width="98%"/>
 
 </div>
